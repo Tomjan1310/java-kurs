@@ -12,7 +12,8 @@ public class K2A2 {
         int stunden = (minuten % (24 * 60)) / 60;
         int restMinuten = minuten % 60;
 
-        System.err.println(minuten + " Minuten entspechen " + tage + " Tagen, " + stunden + " Stunden und " + restMinuten + " Minuten.");
+        System.out.println(minuten + " Minuten entspechen " + tage + " Tagen, " + stunden + " Stunden und " + restMinuten + " Minuten.");
 
+        scanner.close();
     }
 }

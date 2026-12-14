@@ -6,7 +6,7 @@ public class K1A7 {
         int stunden = (minuten % (24 * 60)) / 60;
         int restMinuten = minuten % 60;
 
-        System.err.println("Event in: "+ tage + ":" + stunden + ":" + restMinuten );
+        System.out.println("Event in: "+ tage + ":" + stunden + ":" + restMinuten );
 
     }
 }
