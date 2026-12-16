@@ -1,4 +1,4 @@
-package kapitel_03;
+package kapitel_03.einfuerung;
 
 import java.util.Scanner;
 

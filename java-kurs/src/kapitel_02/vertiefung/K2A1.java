@@ -13,7 +13,7 @@ public class K2A1 {
         System.out.println("Gib diene 2.Zahl ein:");
         int zweite_zahl = scanner.nextInt();
 
-        System.err.println(erste_zahl + " geteilt durch " + zweite_zahl + " ergibt " + (erste_zahl / zweite_zahl));
+        System.out.println(erste_zahl + " geteilt durch " + zweite_zahl + " ergibt " + (erste_zahl / zweite_zahl));
 
        scanner.close(); 
 

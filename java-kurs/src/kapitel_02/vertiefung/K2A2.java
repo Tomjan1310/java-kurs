@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class K2A2 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
-        System.err.println("Wie viele Minuten sollen umgerechnet werden?");
+        System.out.println("Wie viele Minuten sollen umgerechnet werden?");
         int minuten = scanner.nextInt();
 
         int tage = minuten / (24 * 60);
